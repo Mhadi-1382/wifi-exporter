@@ -1,10 +1,6 @@
-<br />
-
 <img src="https://github.com/Mhadi-1382/wifi-exporter/blob/main/assets/logo-transparent.png" alt="wifi-exporter" width="180">
 
-A lightweight Windows utility for exporting and backing up saved Wi-Fi network profiles, with convenient ZIP archive generation.
-
-<br />
+**WiFiExporter** is a lightweight and easy-to-use Windows utility designed to export and back up saved Wi-Fi network profiles. It collects stored network information and packages it into a convenient ZIP archive, making it easier to manage and keep a backup of your Wi-Fi profiles.
 
 ## How It Works
 
