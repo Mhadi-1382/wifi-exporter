@@ -1,10 +1,8 @@
 <br />
 
-<div align="center">
-  <img src="https://github.com/Mhadi-1382/wifi-exporter/blob/main/assets/logo-type-transparent.png" alt="wifi-exporter" width="300">
+<img src="https://github.com/Mhadi-1382/wifi-exporter/blob/main/assets/logo-type-transparent.svg" alt="wifi-exporter" width="200">
   
-  **A lightweight Windows utility for exporting and backing up saved Wi-Fi network profiles, with convenient ZIP archive generation.**
-</div>
+**A lightweight Windows utility for exporting and backing up saved Wi-Fi network profiles, with convenient ZIP archive generation.**
 
 <br />
 
