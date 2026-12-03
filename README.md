@@ -1,6 +1,6 @@
 <br />
 
-<img src="https://github.com/Mhadi-1382/wifi-exporter/blob/main/assets/logo-type-transparent.svg" alt="wifi-exporter" width="200">
+<img src="https://github.com/Mhadi-1382/wifi-exporter/blob/main/assets/logo-transparent.png" alt="wifi-exporter" width="200">
   
 **A lightweight Windows utility for exporting and backing up saved Wi-Fi network profiles, with convenient ZIP archive generation.**
 
@@ -16,7 +16,7 @@ This tool is designed to make backing up saved Wi-Fi profiles quick and easy. It
 
 Download the latest Windows executable from [**Releases**](https://github.com/Mhadi-1382/wifi-exporter/releases).
 
-[Download Latest Release](https://github.com/Mhadi-1382/wifi-exporter/releases/latest)
+[📥 Download Latest Release](https://github.com/Mhadi-1382/wifi-exporter/releases/latest)
 
 ## Development Roadmap
 
